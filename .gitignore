@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+bower_components/
+jspm_packages/
+
+# Build and output directories
+dist/
+build/
+.next/
+.nuxt/
+.gatsby/
+.vuepress/dist
+
+# Caches
+.cache/
+.nyc_output/
+lib-cov/
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+*.komodoproject
+
+# Compiled/compiled binaries
+*.class
+*.dll
+*.exe
+*.so
+*.o
+
+# Package archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.dmg
+*.iso
+*.jar
